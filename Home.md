@@ -1,3 +1,3 @@
 Welcome to the fdnd-contact-microsite-example wiki!
 
-Hier staan verschillende fases van de Dev Life Cycle uitgewerkt. 
+Hier staat de briefing/debriefing voor de opdrachtgever. De wireframe schetsen en breakdownschetsen. 
