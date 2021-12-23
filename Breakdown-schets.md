@@ -1,1 +1,1 @@
-Break-down schets contact microsite
+Zet hier de Break-down schets met uitleg neer. Hoe ga je het technisch aanpakken? Wat voor HTML heb je nodig? Wat voor CSS en welke Javascript is nodig voor je ontwerp?
