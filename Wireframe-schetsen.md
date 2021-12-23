@@ -1,1 +1,1 @@
-Wireframe schetsen voorbeeld voorde contact microsite
+In de WIKI komen ook je ontwerpschetsen te staan. Zoals de Wireframes met uitleg. Het is ook goed om aangepaste wireframe schetsen hier neer te zetten met de feedback van een opdrachtgever of collega.
