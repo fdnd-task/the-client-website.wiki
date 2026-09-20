@@ -29,7 +29,8 @@ Proces van breakdown, HTML onderzoek en CSS layout, hoe ga je de responsive layo
 Een sitemap geeft een gestructureerd overzicht van alle pagina's van een website.
 Er bestaan verschillende (online) tools om sitemaps mee te maken. In Sprint 2 ga je een sitemap schetsen.
 
-![sitemap schets](sitemap.png)
+<img width="1225" height="922" alt="image" src="https://github.com/user-attachments/assets/5c3a54b8-f8f6-448a-9215-15e089421d07" />
+
 
 #### Aanpak
 Teken op het whiteboard een sitemap van de verschillende pagina's van de opdracht die je hebt gekregen (homepage, overzichtspagina, detailpagina, aanmeldpagina, contactpagina, etc...)
@@ -53,12 +54,14 @@ Een **Wireframe** is een schematische tekening van een pagina. Met een Wireframe
 
 Je kan een Wireframe LoFi (low fidelity) of meer HiFi (high fidelity) maken, met meer detail en kleuren. Voor een HiFi Wireframe kun je goed prototype software gebruiken, zoals Figma. Door LoFi Wireframes te schetsen kan je snel verschillende layouts uitproberen, ideeën visualiseren, bespreken en aanpassen.
 
-![LoFi Wireframe schets](wireframe-lofi.png)
+<img width="604" height="468" alt="image" src="https://github.com/user-attachments/assets/357f39d8-cc0f-4d68-8f8f-c42956ab6f5e" />
+
 _Een LoFi Wireframe is een grove schets met genoeg details zodat het in grote lijnen te volgen is. Her en der staan kleine annotaties indien nodig_
 
 Een **Wireflow** toont een aantal schermen van een interactie. Het is nuttig om uit te denken wat een gebruiker te zien krijgt als die iets op een pagina doet, zoals een formulier versturen of met een carrousel verschillende plaatjes of producten bekijken. 
 
-![Wireflow schets](wireflow.png)
+<img width="1109" height="542" alt="image" src="https://github.com/user-attachments/assets/cbf41f90-a662-4318-b61c-751584918715" />
+
 _Met een Wireflow laat je zien hoe een interactie op een pagina eruit komt te zien_
 
 #### Aanpak
@@ -93,7 +96,8 @@ Als je al een volledig ontwerp hebt gekregen, kun je verder met het maken van ee
 ### Breakdown schets
 Een breakdown schets is een Wireframe of Wireflow met annotaties voor de HTML, CSS en/of JS. Het is een methode die frontenders gebruiken om te onderzoeken wat voor techniek nodig is om een ontwerp te realiseren in code.
 
-![Breakdown schets](breakdown.png)
+<img width="1041" height="690" alt="image" src="https://github.com/user-attachments/assets/55c3cc20-6dd4-4314-9c55-bbdc20b83e0b" />
+
 _Door het maken van een breakdown schets onderzoek je hoe je een ontwerp in code kan maken_
 
 Door blokken in de schets te tekenen voor de HTML, de CSS properties te annoteren en ideeën op te schrijven voor de JS kom je er achter wat voor “problemen” je gaat tegenkomen. Dan kan je inspiratie en code-voorbeelden bekijken om te onderzoeken hoe je iets technisch zou kunnen oplossen. Dit gaat je ook helpen als je iets online gaat zoeken, zo kan je gericht zoeken naar oplossingen. 
