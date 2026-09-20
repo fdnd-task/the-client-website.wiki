@@ -10,7 +10,7 @@ Het maakt niet uit hoe ver je bent, je kan altijd feedback halen op stukken code
 
 Vandaag doe je een code review op de HTML en het prototype van het ontwerp (in Figma). Deze review doe je in een duo. Je reviewt het werk van een ander duo. Je bekijkt dus samen in totaal naar twee verschillende repo's. 
 
-1. [Push je laatste werk naar GitHub, publiceer je site via GitHub Pages, plaats een link bij je repo, zet Issues aan](https://github.com/fdnd-task/the-client-website/blob/main/docs/prototyping.md#en-wat-nu-voor-komende-vrijdag).
+1. [Push je laatste werk naar GitHub, publiceer je site via GitHub Pages, plaats een link bij je repo, zet Issues aan](https://github.com/fdnd-task/the-client-website/wiki/prototyping.md#hoe0nu-verder).
 2. Vorm een duo. 
 3. Schrijf wanneer je als duo klaar bent voor een review jullie Github handles op het whiteboard.
 4. Zoek een ander duo voor een review, bij voorkeur met andere opdrachtgevers. Hebben jullie een duo gevonden? Schrijf dan hun namen achter die van jullie op het whiteboard.
