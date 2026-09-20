@@ -119,7 +119,7 @@ Je gaat een breakdown schets maken van het ontwerp dat je hebt gemaakt (of gekre
 
 ## Hoe nu verder?
 
-Nu kun je aan de slag met HTML.
+Als je klaar bent met prototyping kun je aan de slag met HTML. Tijdens de Code & Design review krijg je feedback op je code.
 
 ### Prototype in HTML
 
