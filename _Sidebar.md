@@ -1,5 +1,6 @@
 # Workshops
 
+1. [Instructies](https://github.com/fdnd-task/the-client-website/wiki/home) 
 1. [Sprint Planning](https://github.com/fdnd-task/the-client-website/wiki/sprint-planning)
 2. [Briefing/debriefing](https://github.com/fdnd-task/the-client-website/wiki/briefing-debriefing)
 3. [Prototyping](https://github.com/fdnd-task/the-client-website/wiki/prototyping)
