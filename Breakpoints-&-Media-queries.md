@@ -14,7 +14,7 @@ En media query uitleggen. En mee laten spelen in hun Learning Journal. opdrachtj
 -->
 
 
-Afgelopen week heb je voor [je opdrachtgever](sprint-planning.md) een [prototype in HTML gemaakt](prototyping.md), waar je [feedback](code-design-review-prototype-en-html.md) op hebt gehad tijdens de Code/Design review. Maandag heb je wat geleerd over [Layout Modes in CSS](layout-in-css.md), en daarmee geoefend in [de deeltaak](https://github.com/fdnd-task/layout-in-css).
+Afgelopen week heb je voor je opdrachtgever een prototype in HTML gemaakt, waar je feedback op hebt gehad tijdens de Code & Design review. Maandag heb je geleerd over Layout Modes in CSS, en daarmee geoefend in de deeltaak.
 
 Vandaag ga je er voor zorgen dat verschillende schermformaten een andere layout krijgen: _Responsive Design_. Ook ga je leren hoe _breakpoints_ werken, en hoe je _media queries_ op een handige manier in kunt zetten.
 
