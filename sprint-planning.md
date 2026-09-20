@@ -1,7 +1,3 @@
-# The Client - Website
-
-## Sprint planning
-
 De Sprint planning vindt plaats aan het begin van elke sprint. 
 Je begint een project altijd met een Sprint planning, dan weet je wat de planning is, wat we de komende weken gaan doen en wat er van je wordt verwacht.
 Het doel van een Sprint planning is om te bepalen wat er de komende sprint aan werk opgepakt kan worden.
