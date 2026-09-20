@@ -25,14 +25,14 @@ Proces van breakdown, HTML onderzoek en CSS layout, hoe ga je de responsive layo
 
 
 
-### Sitemap
+## Sitemap
 Een sitemap geeft een gestructureerd overzicht van alle pagina's van een website.
 Er bestaan verschillende (online) tools om sitemaps mee te maken. In Sprint 2 ga je een sitemap schetsen.
 
 <img width="1225" height="922" alt="image" src="https://github.com/user-attachments/assets/5c3a54b8-f8f6-448a-9215-15e089421d07" />
 
 
-#### Aanpak
+### Aanpak
 Teken op het whiteboard een sitemap van de verschillende pagina's van de opdracht die je hebt gekregen (homepage, overzichtspagina, detailpagina, aanmeldpagina, contactpagina, etc...)
 
 1. Schrijf bovenaan de sitemap de _ontwerpvraag_ van de opdrachtgever.
@@ -43,13 +43,13 @@ Teken op het whiteboard een sitemap van de verschillende pagina's van de opdrach
 6. Teken een niveau dieper als er nog meer pagina's zijn, pas de nummering aan, trek lijnen, etc ...
 7. Bespreek je sitemap met een mentor of docent.
 
-#### Bronnen
+### Bronnen Sitemap
 - [How to create a UX Sitemap: a simple guideline](https://uxdesign.cc/how-to-create-a-ux-sitemap-a-simple-guideline-8786c16f85c1)
 <!-- - [Sitemaps & Information Architecture (IA)](https://xd.adobe.com/ideas/process/information-architecture/sitemap-and-information-architecture/) -->
 
 
 
-### Wireframe en Wireflow schetsen
+## Wireframe en Wireflow schetsen
 Een **Wireframe** is een schematische tekening van een pagina. Met een Wireframe kun je (snel) schetsen hoe een pagina er uit kan komen te zien, wat belangrijk is, welke onderdelen waar komen te staan, wat in de _viewport_ staat en wat de interactieve elementen zijn. 
 
 Je kan een Wireframe LoFi (low fidelity) of meer HiFi (high fidelity) maken, met meer detail en kleuren. Voor een HiFi Wireframe kun je goed prototype software gebruiken, zoals Figma. Door LoFi Wireframes te schetsen kan je snel verschillende layouts uitproberen, ideeën visualiseren, bespreken en aanpassen.
@@ -64,7 +64,7 @@ Een **Wireflow** toont een aantal schermen van een interactie. Het is nuttig om 
 
 _Met een Wireflow laat je zien hoe een interactie op een pagina eruit komt te zien_
 
-#### Aanpak
+### Aanpak
 Teken een nette Wireframe van de pagina die je gaat bouwen in Sprint 2. Als je een interactie wil gaan ontwerpen en bouwen, schets dan ook een Wireflow. 
 
 1. Schrijf de titel en een uitleg van de pagina die je gaat ontwerpen bovenaan je schets.
@@ -73,19 +73,19 @@ Teken een nette Wireframe van de pagina die je gaat bouwen in Sprint 2. Als je e
 4. Bespreek je schetsen met een klasgenoot, mentor of docent. Schrijf de feedback op of maak meteen een nieuwe schets. Schets meerdere ideeën uit.
 5. Schets zo nodig interacties uit in een aparte Wireflow.
 
-#### Bronnen
+### Bronnen Wireframe en Wireflow
 - [What is wireframing?](https://www.figma.com/resource-library/what-is-wireframing/)
 - [Wireflows: A UX Deliverable for Workflows and Apps](https://www.nngroup.com/articles/wireflows)
 
 
 
-### HiFi ontwerp in Figma 
+## HiFi ontwerp in Figma 
 _Prototyping tools_ zoals Figma, Sketch of XD zijn handig om een ontwerp in detail uit te werken. Door je ontwerp HiFi uit te werken kun je details, interacties en interface-problemen verkennen en testen.
 
 Nadat je een HiFi ontwerp met code gaat realiseren, gaan er vast nog dingen veranderen. 
 
 
-#### Aanpak
+### Aanpak
 Ontwerp de pagina die je deze sprint gaat maken in Figma. Ontwerp de hele pagina en zorg ervoor dat je al een idee krijgt van wat je in de viewport te zien krijgt. 
 
 Werk het ontwerp uit voor *Small*, *Medium* en *Large* schermen, of werk varianten uit die er nog niet zijn. 
@@ -93,7 +93,7 @@ Werk het ontwerp uit voor *Small*, *Medium* en *Large* schermen, of werk variant
 Als je al een volledig ontwerp hebt gekregen, kun je verder met het maken van een breakdown schets.
 
 
-### Breakdown schets
+## Breakdown schets
 Een breakdown schets is een Wireframe of Wireflow met annotaties voor de HTML, CSS en/of JS. Het is een methode die frontenders gebruiken om te onderzoeken wat voor techniek nodig is om een ontwerp te realiseren in code.
 
 <img width="1041" height="690" alt="image" src="https://github.com/user-attachments/assets/55c3cc20-6dd4-4314-9c55-bbdc20b83e0b" />
@@ -102,7 +102,7 @@ _Door het maken van een breakdown schets onderzoek je hoe je een ontwerp in code
 
 Door blokken in de schets te tekenen voor de HTML, de CSS properties te annoteren en ideeën op te schrijven voor de JS kom je er achter wat voor “problemen” je gaat tegenkomen. Dan kan je inspiratie en code-voorbeelden bekijken om te onderzoeken hoe je iets technisch zou kunnen oplossen. Dit gaat je ook helpen als je iets online gaat zoeken, zo kan je gericht zoeken naar oplossingen. 
 
-#### Aanpak
+### Aanpak
 
 Je gaat een breakdown schets maken van het ontwerp dat je hebt gemaakt (of gekregen) in Figma. 
 
@@ -111,13 +111,13 @@ Je gaat een breakdown schets maken van het ontwerp dat je hebt gemaakt (of gekre
 2. Teken vervolgens een blok om de groeperende onderdelen en schrijf ook hier de HTML elementen erbij. Dit zijn de container elementen zoals `<article>`, `<nav>`, `<main>`, maar ook een `<ul>` voor een lijst, of `<figure>` voor een image zijn container elementen. Denk alvast na over een goede structuur.
 3. Als je (ongeveer) weet welke HTML elementen je nodig hebt, kun je _bedenken_ hoe je de layout in CSS zou kunnen maken. Bekijk de verschillende HTML containers die je hebt genoteerd en bedenk hoe je ze kan vormgeven. Heb je _Grid Layout_ of _Flexbox Layout_ nodig om elementen netjes naast elkaar te tonen? Weet je hoe je elementen kan _Positioneren_? Welke elementen staan automatisch al in de goede _Flow Layout_, doordat je goede HTML hebt bedacht?
 
-#### Bronnen
+### Bronnen Breakdown schets
 
 - [Structuring the web with HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML)
 - [Document and website structure](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Document_and_website_structure)
 - [HTML elements reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
 
-## En wat nu, voor komende vrijdag?
+## Hoe nu verder?
 
 Nu kun je aan de slag met HTML.
 
