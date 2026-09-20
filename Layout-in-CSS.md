@@ -1,7 +1,8 @@
 
 Normal flow of _Flow Layout_ is de manier waarop _block_- en _inline_-elementen op een pagina worden weergegeven voordat er wijzigingen met CSS worden aangebracht. 
 
-![Block and inline layout in normal flow](flow-layout.png)
+<img width="1911" height="733" alt="image" src="https://github.com/user-attachments/assets/26d8108e-f618-4b3c-8f5d-00c245bcd19a" />
+
 *Dat is wat je ziet als je “kale” HTML in de browser bekijkt, en als je gekleurde randen om verschillende elementen zou zetten. Elk element is een rechthoekige “box”. In _Flow Layout_ staan _block level_ boxen onder elkaar, en _inline level_ boxen naast elkaar.*
 
 ## Layout Modes
