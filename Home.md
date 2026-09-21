@@ -15,10 +15,10 @@ Deze leertaak wordt behandeld in Sprint 2. Er worden verschillende workshops aan
 - [Sprint planning](https://github.com/fdnd-task/the-client-website/wiki/sprint-planning) - Maandag week 1
 - [Briefing/debriefing](https://github.com/fdnd-task/the-client-website/wiki/briefing-debriefing) - Maandag week 1
 - [Prototyping](https://github.com/fdnd-task/the-client-website/wiki/prototyping)
-- [Code/Design review Prototype en HTML](https://github.com/fdnd-task/the-client-website/wiki/code-design-review-prototype-en-html)
+- [Code & Design review Prototype en HTML](https://github.com/fdnd-task/the-client-website/wiki/code-&-design-review-prototype-en-html)
 - [Layout in CSS](https://github.com/fdnd-task/the-client-website/wiki/layout-in-css) 
 - [Breakpoints en Media queries](https://github.com/fdnd-task/the-client-website/wiki/breakpoints-en-media-queries) 
-- [Code/Design review layout in CSS](https://github.com/fdnd-task/the-client-website/wiki/code-design-review-layout-in-css)
+- [Code & Design review layout in CSS](https://github.com/fdnd-task/the-client-website/wiki/code-&-design-review-layout-in-css)
 - [Code conventies](https://github.com/fdnd-task/the-client-website/wiki/code-conventies) 
 - [Wrap-up](https://github.com/fdnd-task/the-client-website/wiki/wrap-up) 
 - [Sprint review](https://github.com/fdnd-task/the-client-website/wiki/sprint-review) 
