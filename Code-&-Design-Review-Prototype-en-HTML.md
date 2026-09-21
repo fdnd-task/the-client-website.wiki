@@ -10,7 +10,7 @@ Het maakt niet uit hoe ver je bent, je kan altijd feedback halen op stukken code
 
 Vandaag doe je een code review op de HTML en het prototype van het ontwerp (in Figma). Deze review doe je in een duo. Je reviewt het werk van een ander duo. Je bekijkt dus samen in totaal naar twee verschillende repo's. 
 
-1. [Push je laatste werk naar GitHub, publiceer je site via GitHub Pages, plaats een link bij je repo, zet Issues aan](https://github.com/fdnd-task/the-client-website/wiki/prototyping.md#hoe0nu-verder).
+1. [Push je laatste werk naar GitHub, publiceer je site via GitHub Pages, plaats een link bij je repo, zet Issues aan](https://github.com/fdnd-task/the-client-website/wiki/prototyping#hoe-nu-verder).
 2. Vorm een duo. 
 3. Schrijf wanneer je als duo klaar bent voor een review jullie Github handles op het whiteboard.
 4. Zoek een ander duo voor een review, bij voorkeur met andere opdrachtgevers. Hebben jullie een duo gevonden? Schrijf dan hun namen achter die van jullie op het whiteboard.
@@ -30,14 +30,14 @@ Vandaag doe je een code review op de HTML en het prototype van het ontwerp (in F
 
 ## Prototype ontwerp in Figma
 
-Pak het ontwerp in de Hifi schets of Figma er opnieuw bij en geef feedback op de volgende punten:
-1.  Is de hele pagina vormgegeven, of ontbreken er onderdelen? Bekijk de sitemap om de structuur van de website te begrijpen.
+Pak het ontwerp van de Hifi schets of Figma er opnieuw bij en geef feedback op de volgende punten door een issue achter te laten:
+1.  Is de hele pagina vormgegeven of ontbreken er onderdelen? Bekijk de sitemap om de structuur van de website te begrijpen.
 2.  Is er een responsive ontwerp gemaakt voor verschillende schermformaten? En hoe is hier alvast rekening mee gehouden in de HTML?
 3.  Kun je feedback geven op de visuele hiërarchie?
 
 ## Feedback bekijken, op waarde schatten en taken inplannen
 
-Nadat je de code/design review hebt uitgevoerd, is het tijd om alle ontvangen feedback te bekijken. Bepaal welke feedback waardevol is. Geef dit ook terug aan degene van wie je de feedback hebt onvangen (je kunt reageren op issues en daar iemand in taggen). Bepaal vervolgens met welke feedback je maandag aan de slag gaat. Maak waar nodig issues aan. 
+Nadat je de code/design review hebt uitgevoerd, is het tijd om alle ontvangen feedback te bekijken. Bepaal welke feedback waardevol is. Geef dit ook terug aan degene van wie je de feedback hebt ontvangen (je kunt reageren op issues en daar iemand in taggen). Bepaal vervolgens met welke feedback je maandag aan de slag gaat. Maak waar nodig issues aan. 
 
 ### Bronnen
 
