@@ -22,7 +22,7 @@ De debriefing is noodzakelijk voor:
 
 ### Aanpak
 
- 1. begin met het maken van een _mindmap_ met alle onderdelen van een debriefing, vul zoveel mogelijk informatie in die je al weet of kan opzoeken. 
+ 1. begin met het maken van een _mindmap_ op het whiteboard met alle onderdelen van een debriefing, vul zoveel mogelijk informatie in die je al weet of kan opzoeken. 
  2. Maak een lijst met vragen van de dingen die je nog niet weet, neem dit mee naar de briefing van de opdrachtgever.
  3. Tijdens en na de briefing met de opdrachtgever maak je de _mindmap_ af.
  4. Werk eerst je eigen debriefing uit en voeg het dan samen met de andere studenten uit je squad.
