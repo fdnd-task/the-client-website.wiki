@@ -7,7 +7,7 @@ Het briefingproces bestaat uit twee delen: een briefing van de opdrachtgever en 
 
 Voordat je naar de briefing van de opdrachtgever gaat, bereid je je voor op het gesprek, zodat je weet welke vragen je moet stellen. Na de briefing stuur je de opdrachtgever een debriefing, waarin je in eigen woorden opschrijft wat jij denkt dat de opdracht inhoudt. 
 
-<img width="592" height="498" alt="image" src="https://github.com/user-attachments/assets/78b2b19a-d963-4c3e-94cc-1a9b182371fc" />
+<img width="592" alt="" src="https://github.com/user-attachments/assets/78b2b19a-d963-4c3e-94cc-1a9b182371fc" />
 
 _Het proces van briefing / debriefing, stel je vragen tijdens de briefing met de opdrachtgever, schrijf een debriefing en werk iteratief aan de website, laat bij de sprint review zien wat je hebt gemaakt en check of het voldoet aan de wensen van de opdrachtgever_
 
