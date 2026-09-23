@@ -29,7 +29,7 @@ Proces van breakdown, HTML onderzoek en CSS layout, hoe ga je de responsive layo
 Een sitemap geeft een gestructureerd overzicht van alle pagina's van een website.
 Er bestaan verschillende (online) tools om sitemaps mee te maken. In Sprint 2 ga je een sitemap schetsen.
 
-<img width="1225" height="922" alt="image" src="https://github.com/user-attachments/assets/5c3a54b8-f8f6-448a-9215-15e089421d07" />
+<img width="1225" alt="" src="https://github.com/user-attachments/assets/5c3a54b8-f8f6-448a-9215-15e089421d07" />
 
 
 ### Aanpak
@@ -41,7 +41,7 @@ Teken op het whiteboard een sitemap van de verschillende pagina's van de opdrach
 4. Teken daarna alle pagina's die onder de homepage vallen (_primary pages_), trek rechte lijnen tussen de homepage en de _primary pages_, schrijf de titel van de pagina op en geef de nummers 1.0, 2.0, 3.0, ...
 5. Teken de pagina's die een niveau dieper horen (_secondary pages_), trek lijnen tussen de _primary pages_ en de bijhorende _secondary pages_, schrijf de titel van de pagina op en geef ze een nummer 2.1, 2.2, ... als ze onder pagina 2.0 vallen. 
 6. Teken een niveau dieper als er nog meer pagina's zijn, pas de nummering aan, trek lijnen, etc ...
-7. Bespreek je sitemap met een mentor of docent.
+7. Bespreek je sitemap met je tafel en een mentor.
 
 ### Bronnen Sitemap
 - [How to create a UX Sitemap: a simple guideline](https://uxdesign.cc/how-to-create-a-ux-sitemap-a-simple-guideline-8786c16f85c1)
@@ -54,13 +54,13 @@ Een **Wireframe** is een schematische tekening van een pagina. Met een Wireframe
 
 Je kan een Wireframe LoFi (low fidelity) of meer HiFi (high fidelity) maken, met meer detail en kleuren. Voor een HiFi Wireframe kun je goed prototype software gebruiken, zoals Figma. Door LoFi Wireframes te schetsen kan je snel verschillende layouts uitproberen, ideeën visualiseren, bespreken en aanpassen.
 
-<img width="604" height="468" alt="image" src="https://github.com/user-attachments/assets/357f39d8-cc0f-4d68-8f8f-c42956ab6f5e" />
+<img width="604" alt="" src="https://github.com/user-attachments/assets/357f39d8-cc0f-4d68-8f8f-c42956ab6f5e" />
 
 _Een LoFi Wireframe is een grove schets met genoeg details zodat het in grote lijnen te volgen is. Her en der staan kleine annotaties indien nodig_
 
 Een **Wireflow** toont een aantal schermen van een interactie. Het is nuttig om uit te denken wat een gebruiker te zien krijgt als die iets op een pagina doet, zoals een formulier versturen of met een carrousel verschillende plaatjes of producten bekijken. 
 
-<img width="1109" height="542" alt="image" src="https://github.com/user-attachments/assets/cbf41f90-a662-4318-b61c-751584918715" />
+<img width="1109" alt="" src="https://github.com/user-attachments/assets/cbf41f90-a662-4318-b61c-751584918715" />
 
 _Met een Wireflow laat je zien hoe een interactie op een pagina eruit komt te zien_
 
@@ -70,7 +70,7 @@ Teken een nette Wireframe van de pagina die je gaat bouwen in Sprint 2. Als je e
 1. Schrijf de titel en een uitleg van de pagina die je gaat ontwerpen bovenaan je schets.
 2. Schets de hele pagina die je gaat maken. Geef duidelijk aan welke onderdelen waar komen te staan. Gebruik _Visuele Hiërarchie_ voor _belangrijkste informatie_, _belangrijke details_ en _achtergrondinformatie_. Schrijf de titels uit en maak duidelijk wat interactieve elementen zijn, zoals buttons en links. Schets netjes met rechte lijnen en zorg dat elementen de juiste verhoudingen en formaten hebben.
 3. Schets voor responsive: hoe ziet de layout er uit voor *Small*, *Medium* en *Large* schermen. 
-4. Bespreek je schetsen met een klasgenoot, mentor of docent. Schrijf de feedback op of maak meteen een nieuwe schets. Schets meerdere ideeën uit.
+4. Bespreek je schetsen met een klasgenoot en een mentor. Schrijf de feedback op of maak meteen een nieuwe schets. Schets meerdere ideeën uit.
 5. Schets zo nodig interacties uit in een aparte Wireflow.
 
 ### Bronnen Wireframe en Wireflow
@@ -119,7 +119,7 @@ Je gaat een breakdown schets maken van het ontwerp dat je hebt gemaakt (of gekre
 
 ## Hoe nu verder?
 
-Als je klaar bent met prototyping kun je aan de slag met HTML. Tijdens de Code & Design review krijg je feedback op je code.
+Als je klaar bent met prototyping kun je aan de slag met HTML. Tijdens de Code & Design review op vrijdag krijg je feedback op je code.
 
 ### Prototype in HTML
 
