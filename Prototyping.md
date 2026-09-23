@@ -96,7 +96,7 @@ Als je al een volledig ontwerp hebt gekregen, kun je verder met het maken van ee
 ## Breakdown schets
 Een breakdown schets is een Wireframe of Wireflow met annotaties voor de HTML, CSS en/of JS. Het is een methode die frontenders gebruiken om te onderzoeken wat voor techniek nodig is om een ontwerp te realiseren in code.
 
-<img width="1041" height="690" alt="image" src="https://github.com/user-attachments/assets/55c3cc20-6dd4-4314-9c55-bbdc20b83e0b" />
+<img width="1041" alt="" src="https://github.com/user-attachments/assets/55c3cc20-6dd4-4314-9c55-bbdc20b83e0b" />
 
 _Door het maken van een breakdown schets onderzoek je hoe je een ontwerp in code kan maken_
 
