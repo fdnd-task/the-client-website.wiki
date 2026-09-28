@@ -6,10 +6,15 @@ Dat is wat je ziet als je “kale” HTML in de browser bekijkt, en als je gekle
 <img width="1911" alt="image" src="https://github.com/user-attachments/assets/26d8108e-f618-4b3c-8f5d-00c245bcd19a" />
 
 
+### Opdracht flow layout
+
+Onderzoek met je tafel welke elementen op [fronteers.nl](https://fronteers.nl) block level zijn en welke inline level. Gebruik de inspector om met rode borders de block level elementen zien, en met blauwe borders de inline level elementen. (tip: `border: 1px red solid`)
+
+
 
 ## Layout Modes
 
-Met CSS kun je met verschillende *modes* een layout kan maken. We onderscheiden 7 layout modes. Onderzoek met je tafel de verschillende Layout Modes in CSS, en schets op het whiteboard van elke mode een voorbeeld:
+Met CSS kun je met verschillende *modes* een layout kan maken. We onderscheiden 7 layout modes. :
 
 - Flow Layout (Normal Flow)
 - Grid Layout
@@ -18,6 +23,9 @@ Met CSS kun je met verschillende *modes* een layout kan maken. We onderscheiden 
 - Float Layout
 - Multi-column Layout
 - Table Layout
+
+### Opdracht Layout Modes
+Onderzoek met je tafel de verschillende Layout Modes in CSS, en schets op het whiteboard van elke mode een voorbeeld. (search tip: "mdn layout modes")
 
 ## Layout in CSS oefenen
 
