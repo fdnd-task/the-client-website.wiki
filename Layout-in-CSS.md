@@ -8,7 +8,7 @@ Dat is wat je ziet als je “kale” HTML in de browser bekijkt, en als je gekle
 
 ### Opdracht flow layout
 
-Onderzoek met je tafel welke elementen op [fronteers.nl](https://fronteers.nl) block level zijn en welke inline level. Gebruik de inspector om met rode borders de block level elementen zien, en met blauwe borders de inline level elementen. (tip: `border: 1px red solid`)
+Onderzoek met je tafel welke elementen op [fronteers.nl](https://fronteers.nl) block level zijn en welke inline level. Gebruik de inspector om de CSS weg te gooien en laat met rode borders de block level elementen zien, en met blauwe borders de inline level elementen. (tip: `border: 1px red solid`)
 
 
 
