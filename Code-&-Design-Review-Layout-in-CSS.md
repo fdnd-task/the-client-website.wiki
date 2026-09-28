@@ -17,7 +17,7 @@ Deze code-review voer je uit aan jouw tafel mét de mentor; je bent dus met 3–
 
 ## Leertaak the-client-website
 
-Werk in duo's voor deze code-review: jullie doen met 2 studenten minimaal 2 reviews bij een andere student van een andere tafel, en zorg dat je zelf ook 2 reviews krijgt van andere duo's. Mentoren reviewen apart de code van _alle_ studenten aan tafel, ook met de volgende richtlijnen:
+Werk in duo's voor deze code-review: jullie doen met 2 studenten minimaal 2 reviews bij een andere student van een andere tafel, en zorg dat je zelf ook 2 reviews krijgt van andere duo's.
 
 1. Pak het ontwerp in de Hifi schets of Figma erbij, en de gemaakte breakdownschets.
 2. Bekijk eerst de _One Column Layout_ en kijk of het volgens de [basisregels van leesbare tekst](breakpoints-en-media-queries.md) is opgemaakt. Maak een issue aan als iets ontbreekt.
