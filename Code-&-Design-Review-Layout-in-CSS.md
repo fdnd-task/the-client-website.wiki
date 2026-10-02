@@ -1,15 +1,15 @@
 
-Deze week ben je aan de slag gegaan met Layout Modes in CSS. Dit heb je eerst geoefend in de deeltaak “layout-in-css en later heb je deze stof toegepast in de leertaak (de opdracht voor de opdrachtgever). 
+Deze week ben je aan de slag gegaan met Layout Modes in CSS. Dit heb je eerst geoefend in de deeltaak _layout-in-css_ en later heb je deze stof toegepast in de leertaak (de opdracht voor de opdrachtgever). 
 
 ### Aanpak
 
-Vandaag doe je een code review op de CSS van de deeltaak “layout-in-css” en een code-review op de leertaak “the-client-website“.
+Vandaag doe je een code review op de CSS van de deeltaak _layout-in-css_ en een code-review op de leertaak _the-client-website_.
 
 ## Deeltaak layout-in-css
 
-Deze code-review voer je uit aan jouw tafel mét de mentor; je bent dus met 3–4 studenten en één mentor. 
+Deze code-review voer je uit aan jouw tafel mét een mentor; je bent dus met 3–4 studenten en één mentor. 
 
-1. [Zorg dat je de DoD('s) van de deeltaak hebt afgerond](https://github.com/fdnd-task/layout-in-css/blob/main/docs/INSTRUCTIONS.md#definition-of-done). Push je laatste werk naar GitHub, publiceer je site via GitHub Pages en plaats een link bij je repo.
+1. [Zorg dat je de DoD('s) van de deeltaak hebt afgerond](https://programma.fdnd.nl/workflow-tooling-frameworks/lose-your-head). Push je laatste werk naar GitHub, publiceer je site via GitHub Pages en plaats een link bij je repo.
 2. Ga samen met jullie mentor de 9 basic layouts af. Per layout schrijft één student de CSS uitwerking op het whiteboard en laat de breakdownschets zien op de laptop. 
 3. Heeft iedereen dezelfde oplossing als die op het whiteboard? Bespreek met elkaar de verschillen. CSS heeft een aantal verschillende manieren waarop je HTML kunt voorzien van een layout. Elke manier heeft eigen voor- en nadelen. Bespreek die ook met elkaar.
 4. Herhaal stap 2 en 3 voor alle 9 basic layouts. Elke student laat dus minimaal één layout zien op het whiteboard.
@@ -17,12 +17,12 @@ Deze code-review voer je uit aan jouw tafel mét de mentor; je bent dus met 3–
 
 ## Leertaak the-client-website
 
-Werk in duo's voor deze code-review: jullie doen met 2 studenten minimaal 2 reviews bij een andere student van een andere tafel, en zorg dat je zelf ook 2 reviews krijgt van andere duo's.
+Werk in duo's voor deze code-review: jullie doen samen minimaal 2 reviews voor het andere duo aan jouw tafel. 
 
 1. Pak het ontwerp in de Hifi schets of Figma erbij, en de gemaakte breakdownschets.
-2. Bekijk eerst de _One Column Layout_ en kijk of het volgens de [basisregels van leesbare tekst](breakpoints-en-media-queries.md) is opgemaakt. Maak een issue aan als iets ontbreekt.
+2. Bekijk eerst de _One Column Layout_ en kijk of het volgens de [basisregels van leesbare tekst](https://github.com/fdnd-task/the-client-website/wiki/breakpoints-en-media-queries#goed-leesbare-teksten) is opgemaakt. Maak een issue aan als iets ontbreekt.
 3. Bespreek met elkaar welke Layout Modes geschikt zouden zijn voor de verschillende onderdelen in het ontwerp. Hint 1: Flow Layout, Grid Layout, Flexible Box Layout, Float Layout of Positioned Layout. Hint 2: Layout Modes zijn net als HTML elementen ook te nesten. Je kunt bijvoorbeeld dus een Flexible Box Layout gebruiken _in_ een Grid item.
-4. Bekijk of de CSS en media queries [_Mobile First_](breakpoints-en-media-queries.md) zijn opgezet. Maak een nieuw issue met uitleg over Mobile First ontwikkelen, als dat nog niet zo is. _Tip: kijk ook meteen of er met geneste CSS is gewerkt._
+4. Bekijk of de CSS en media queries [_Mobile First_](https://github.com/fdnd-task/the-client-website/wiki/breakpoints-en-media-queries) zijn opgezet. Maak een nieuw issue met uitleg over Mobile First ontwikkelen, als dat nog niet zo is. _Tip: kijk ook meteen of er met geneste CSS is gewerkt._
 5. Bekijk de website en de CSS (via devtools of in GitHub) en bepaal of de verschillende Layout Modes logisch, duidelijk en bruikbaar zijn opgezet. Schrijf je gedachten in een nieuw issue als reactie.
 
 ### Bronnen
