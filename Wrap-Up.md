@@ -28,7 +28,7 @@ Waarom doe je dit?
 -->
 
 Voor een goede Sprint Review heb je een goede voorbereiding nodig. 
-Een tweedejaars zorgt voor een agenda, zodat de Review soepeltjes verloopt. 
+Zorg voor een agenda, zodat de Review soepeltjes verloopt. 
 In de Review gaat het erom dat je feedback krijgt op het gemaakte werk en dat je de feedback gebruikt voor de volgende sprint(s).
 
 ### Definieer het doel
@@ -56,7 +56,7 @@ Geef de demonstratie aan je medestudenten en een mentor en geef elkaar tips en t
 Een Sprint Review is bedoeld om feedback te krijgen op het geleverde werk. Zorg dat je feedback krijgt en dat de opdrachtgever wordt aangemoedigd om specifiek en constructief te zijn in hun feedback. Je kan ook vragen stellen om de behoeften en verwachtingen van de opdrachtgever (nog) beter te begrijpen.
 
 #### Voorbereiding
-Bespreek met andere studenten welke vragen jullie aan de opdrachtgever willen stellen en schrijf de vragen op voor donderdag. Vergeet niet tijdens de Sprint Review de antwoorden op te schrijven als je je website laat zien.
+Bespreek met andere studenten welke vragen jullie aan de opdrachtgever willen stellen en schrijf de vragen op voor donderdag. Vergeet niet tijdens de Sprint Review de antwoorden op te schrijven als je je website laat zien. Documenteer de vragen en antwoorden in een issue.
 
 
 ### Beoordeel de feedback
