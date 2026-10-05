@@ -215,7 +215,7 @@ body {
 footer {
     text-align: right;
 
-    /* de tekst in de footer centreert dan weer wat later */
+    /* De tekst in de footer centreert dan weer wat later */
     @media (width > 32em) {
         text-align: center;
     }
