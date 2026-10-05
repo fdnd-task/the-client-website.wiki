@@ -194,11 +194,13 @@ footer {
 ```css
 body {
     line-height: 1.5;
+
     @media (width > 30em) {
         display: grid;
         grid-template-columns: 1fr 1fr;
     }
 }
+
 .navigation {
     font-weight: bold;
 
@@ -210,6 +212,8 @@ body {
 }
 footer {
     text-align: right;
+
+    /* de tekst in de footer centreert dan weer wat later */
     @media (width > 32em) {
         text-align: center;
     }
