@@ -132,8 +132,10 @@ body {
 
 nav {
     display: flex;
+
     ul {
-        list-style: none;
+        list-style-type: "";
+        padding-left:0;
     }
 }
 
@@ -147,7 +149,7 @@ a.belangrijk {
 }
 
 footer {
-    font-size: smaller;
+    color: SlateGray;
 }
 ```
 
