@@ -141,7 +141,7 @@ nav {
     text-align: center;
 }
 
-a.button {
+a.belangrijk {
     padding: .5em;
     border: 1px solid;
 }
@@ -194,7 +194,7 @@ footer {
 ```css
 body {
     line-height: 1.5;
-    @media (min-width: 30em) {
+    @media (width > 30em) {
         display: grid;
         grid-template-columns: 1fr 1fr;
     }
@@ -203,14 +203,14 @@ body {
     font-weight: bold;
 
     /* De navigatie mag al eerder naast elkaar */
-    @media (min-width: 26em) {
+    @media (width > 26em) {
         display: flex;
         justify-content: space-between;
     }
 }
 footer {
     text-align: right;
-    @media (min-width: 32em) {
+    @media (width > 32em) {
         text-align: center;
     }
 }
@@ -263,11 +263,10 @@ Vrijdag heb je waarschijnlijk wat issues ingeschoten gekregen tijdens de code & 
 
 En vergeet niet dat je via issues ook om feedback op je werk kunt vragen aan een docent, door diegene te _taggen_:
 
-| Squad 1i |       | Squad 1J      |       |
-| -------- | -------- | -------- | -------- |
-| Koop | @KoopReynders | Krijn | @KrijnHoetmer | 
-| Joost | @joostf | Cyd | @cydstumpel |
-| Gwen  | @gwen-bo | Sanne  | @shooft |
-| Jad  | @jadjoubran | Suus | @suustenvoorde |
+| Squad 1i |               | Squad 1J |                |
+| -------- | --------      | -------- | --------       |
+| Koop     | @KoopReynders | Krijn    | @KrijnHoetmer  | 
+| Joost    | @joostf       | Cyd      | @cydstumpel    |
+| Sanne    | @shooft       | Suus     | @suustenvoorde |
 
 <img width="838" height="317" alt="image" src="https://github.com/user-attachments/assets/c42d276b-8361-4c0c-87a1-237682d8bbe4" />
