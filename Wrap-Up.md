@@ -8,9 +8,11 @@ Als je een sprint afsluit, zorg er dan voor dat je *repository* een nette Readme
 
 De Sprint Review is bedoeld als het officiële moment tijdens elke sprint, waarin je het gemaakte werk bespreekt met de opdrachtgever. De opdrachtgever geeft feedback naar aanleiding van het (deel)product dat gedemonstreerd is. Het maakt niet uit dat de opdracht nog niet af is, je kan altijd laten zien waar je aan hebt gewerkt en bespreken of jouw oplossing overeenkomt met de wensen van de opdrachtgever.
 
+Bij de Sprint Review laat je zien wat je hebt gemaakt, zo check je of het voldoet aan de briefing van de opdrachtgever:
+
 <img width="592" height="498" alt="image" src="https://github.com/user-attachments/assets/ea4a2c46-d1da-4743-9334-1d9fff7a181b" />
 
-_Laat bij de Sprint Review zien wat je hebt gemaakt, zo check je of het voldoet aan de briefing van de opdrachtgever_
+
 
 De demonstratie aan de opdrachtgever moet letterlijk genomen worden. Het is dus geen PowerPoint-presentatie met daarin een weergave van de doelen en resultaten, maar het daadwerkelijk laten zien van het opgeleverde werk. Als het doel was om een website te ontwerpen en maken, demonstreer je de website, zodat de opdrachtgever het kan bekijken en uitproberen. 
 
