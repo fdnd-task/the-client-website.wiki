@@ -8,6 +8,13 @@ In de Sprint Planning van Sprint 2 ga je kennismaken met de opdrachtgever en kri
 
 ## Aanpak
 
+Bij FDND gebruiken we voor de fasering van opdrachten een projectmethodiek (Scrum) die in de beroepspraktijk standaard is. Scrum hanteert een projectcyclus die de development-lifecycle (DLC) wordt genoemd. De verschillende fases van de Development-Lifecycle gebruik je om je werk gestructureerd aan te pakken. 
+
+<img width="1860" alt="" src="https://github.com/user-attachments/assets/267a0de1-033a-4447-a6f4-32a925360e43" />
+
+
+### Leertaak analyseren en projecten kiezen
+
 1. Bekijk het programma van Sprint 2 op [programma.fdnd.nl](https://programma.fdnd.nl/)
 2. Fork deze leertaak en post de URL van je repo in het Teams kanaal _#Sprint 02 - The Client_. (Let op: dit kanaal moet je nog even toevoegen aan je lijst met kanalen.)
 3. Maak een nieuw _Project Board_ aan op GitHub. Neem de belangrijke momenten en opdrachten uit het programma op in je _Project Board_, zoals de code/design reviews, de opdrachten die op het programma staan en de Sprint Review. (Tip: Je werkt 4 sprints aan dit project. Plan ook alvast de overige 3 Sprint Reviews in.)
