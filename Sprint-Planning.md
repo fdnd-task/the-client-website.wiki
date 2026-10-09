@@ -13,7 +13,7 @@ Bij FDND gebruiken we voor de fasering van opdrachten een projectmethodiek (Scru
 <img width="1860" alt="" src="https://github.com/user-attachments/assets/267a0de1-033a-4447-a6f4-32a925360e43" />
 
 
-### Leertaak analyseren en projecten kiezen
+### Leertaak analyseren, project kiezen en briefing voorbereiden
 
 1. Bekijk het programma van Sprint 2 op [programma.fdnd.nl](https://programma.fdnd.nl/)
 2. Fork deze leertaak en post de URL van je repo in het Teams kanaal _#Sprint 02 - The Client_. (Let op: dit kanaal moet je nog even toevoegen aan je lijst met kanalen.)
